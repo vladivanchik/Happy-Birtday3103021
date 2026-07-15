@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С днём рождения, Амалия!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="falling-images" id="falling-images" aria-hidden="true"></div>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Для самой прекрасной</p>
+                <h1 class="fade-text">Амаля, поздравляю тебя с днём рождения!!!💘💘💘</h1>
+                <p class="hero-subtitle">Оставайся такой же красивой, умной и доброй какая ты есть сейчас!!!</p>
+                <a href="#gallery" class="scroll-link">Пролистать вниз</a>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section reveal">
+            <div class="section-heading">
+                <p class="eyebrow">Фоточки красотки🫣</p>
+                <h2>Пока здесь лишь фотографии с твоих соц сетей, но я надеюсь, что когда-то у нас появятся собственные воспоминания😊</h2>
+            </div>
+            <div class="scroll-down-container">
+                <a href="#gift-section" class="scroll-link">Пролистать ещё ниже</a>
+            </div>
+
+            <div class="photo-grid">
+                <article class="photo-card">
+                    <div class="photo-placeholder"><img src="src/Amalia1.jpg" alt="Фото 1"></div>
+                    <h3>Супер красотка</h3>
+                    <p>🔥🔥🔥🫣🫣🫣</p>
+                </article>
+                <article class="photo-card">
+                    <div class="photo-placeholder"><img src="src/Amalia2.jpg" alt="Фото 2"></div>
+                    <h3>Законно быть такой красивой??</h3>
+                    <p>😧😧😧🤯🤯🤯</p>
+                </article>
+                <article class="photo-card">
+                    <div class="photo-placeholder"><img src="src/Amalia3.jpg" alt="Фото 3"></div>
+                    <h3>Ну какая же ты вайбушечка!!!</h3>
+                    <p>🤭🤭🤭🥳🥳🥳</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="gift-section" class="gift-section reveal">
+            <div class="gift-content">
+                <p class="eyebrow">Ну что же...</p>
+                <h2>Здесь спрятан твой подарок 🎁</h2>
+                <a id="reveal-gift" class="gift-button" href="surprise.html">НАЖМИ МЕНЯ ✨</a>
+                <div id="confetti-container" class="confetti-container" aria-hidden="true"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
